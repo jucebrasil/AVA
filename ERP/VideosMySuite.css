@@ -92,39 +92,94 @@ span {
 }
 
 .container-video {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center; /* Alinha os vídeos no centro horizontalmente */
-  align-items: center; /* Opcional: alinha os vídeos no centro verticalmente, se necessário */
-  gap: 20px; /* Espaçamento entre os blocos */
-  padding: 50px;
-  margin: 0 auto; /* Garante centralização */
-  align-content: stretch;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    margin: 0 auto;
 }
 
 .video {
-  display: flex;
-  flex-direction: column;
-  align-items: center; /* Centraliza o conteúdo de cada bloco */
-  max-width: 380px;
-  width: 100%;
-  margin: 20px;
-  align-content: stretch;
-  padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 380px;
+    width: 100%;
+    margin: 20px;
+    padding: 0;
+}
+
+.video-player {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.video-capa {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+    background-color: #000;
+}
+
+.video-capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.botao-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.video-capa:hover .botao-play {
+    background-color: #2e3192;
 }
 
 .video iframe {
-  width: 100%;
-  height: 80px;
-  border: none;
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
 }
 
 .video-texto p {
-  color: #2e3192;
-  font-weight: bold;
-  font-size: 16px;
-  text-align: center; /* Alinha o texto no centro */
-  margin-top: 10px;
+    color: #2e3192;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .container-video {
+        padding: 15px;
+    }
+
+    .video {
+        margin: 10px 0;
+    }
 }
 
 h1 {
