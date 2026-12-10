@@ -95,9 +95,9 @@ span {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
-    gap: 20px;
-    padding: 50px;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 50px 20px;
     margin: 0 auto;
 }
 
@@ -105,10 +105,26 @@ span {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 380px;
+    max-width: 450px;
     width: 100%;
-    margin: 20px;
     padding: 0;
+    margin: 0;
+}
+
+.video iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.video-texto p {
+    color: #2e3192;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
 }
 
 .video-player {
@@ -157,20 +173,6 @@ span {
     background-color: #2e3192;
 }
 
-.video iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
-}
-
-.video-texto p {
-    color: #2e3192;
-    font-weight: bold;
-    font-size: 16px;
-    text-align: center;
-    margin-top: 10px;
-}
 
 @media (max-width: 600px) {
     .container-video {
