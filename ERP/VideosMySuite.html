@@ -38,31 +38,45 @@
     </header>
     <article>
     <div class="container-video">
+
+        <!-- Atendimento Telefônico -->
         <div class="video">
-            <a href="https://youtu.be/HKUA5T3THbE">
-              <video src="https://youtu.be/b6P9jUIKSpw?list=PLmwQBynF9EwKAvTo9sZFAOqE5-l4a4Y5Z" 
-                poster = "Suporte/AtendimentoTelefonico.png"
-                type="video/mkv"
-                controls
-                width="400"
-                ></a>
-              </video>
-          <div class="video-texto">
-            <p>Atendimento Telefônico</p>
-          </div>
-        </div>              
+            <div class="video-player">
+                <button class="video-capa"
+                    onclick="reproduzirVideo(this, 'HKUA5T3THbE')"
+                    aria-label="Reproduzir Atendimento Telefônico">
+
+                    <img src="Suporte/AtendimentoTelefonico.png"
+                         alt="Atendimento Telefônico">
+
+                    <span class="botao-play">▶</span>
+                </button>
+            </div>
+
+            <div class="video-texto">
+                <p>Atendimento Telefônico</p>
+            </div>
+        </div>
+
+        <!-- Help Desk -->
         <div class="video">
-            <a href="https://youtu.be/b6P9jUIKSpw">
-              <video src="https://youtu.be/b6P9jUIKSpw?list=PLmwQBynF9EwKAvTo9sZFAOqE5-l4a4Y5Z"
-                poster = "Suporte/HelpDesk.png" 
-                type="video/mkv"
-                controls
-                width="400"
-            ></a></video>
+            <div class="video-player">
+                <button class="video-capa"
+                    onclick="reproduzirVideo(this, 'b6P9jUIKSpw')"
+                    aria-label="Reproduzir Help Desk">
+
+                    <img src="Suporte/HelpDesk.png"
+                         alt="Help Desk">
+
+                    <span class="botao-play">▶</span>
+                </button>
+            </div>
+
             <div class="video-texto">
                 <p>Help Desk</p>
             </div>
-          </div>
+        </div>
+
     </div>
 </article>
 <footer>
