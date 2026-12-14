@@ -140,7 +140,7 @@ section.pagina-inicial {
   text-decoration: none;
   color: #fff;
   margin-top: 10px;
-  width: 20%; /* Define um tamanho fixo ou proporcional */
+  width: 30%; /* Define um tamanho fixo ou proporcional */
 }
 .pagina-inicial .ambiente-box {
   display: inline-block;
